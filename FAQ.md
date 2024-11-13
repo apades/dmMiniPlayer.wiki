@@ -16,7 +16,7 @@ Firefox have not lastest PIP API, so not planned. Ohter base on chromium browser
 
 Firefox没有最新的画中画API，所以不打算支持。其他基于chromium的浏览器也许可以使用，但我不想测试，请使用 Edge 或 chrome。
 
-## Q: Clicking on the extends on some websites will pop up this window, and this line in the browser top cannot be removed. 在一些网站点击插件会弹出这个窗口，并且浏览器上面这行没法去掉
+## Q: Clicking on the extension on some websites will pop up this window, and this line in the browser top cannot be removed. 在一些网站点击插件会弹出这个窗口，并且浏览器上面这行没法去掉
 ![image](https://github.com/user-attachments/assets/e2de0d1d-09e5-4631-a780-1f28b8097837)
 ![image](https://github.com/user-attachments/assets/6a8ea012-18ce-4661-b143-d6db5b7567d8)
 
