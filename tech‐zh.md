@@ -54,6 +54,7 @@
   1. 无法隐藏浏览器顶部的共享标签页提示 ![image](https://github.com/user-attachments/assets/6a8ea012-18ce-4661-b143-d6db5b7567d8)
   2. 视频交互有略微延迟
   3. 需要chrome 104版本及以上
+  4. 该网页的滚动操作导致视频不在视窗内，会导致画中画的视频不正常
 
 ## webRTC
 ![image](https://github.com/user-attachments/assets/4ed7c9cd-15be-4c0b-8a34-1c8617ed7b0a)
