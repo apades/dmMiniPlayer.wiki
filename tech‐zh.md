@@ -57,7 +57,7 @@
   4. 该网页的其他操作导致视频不在视窗内，会导致画中画的视频不正常
   5. 源视频中的播放器上功能、浮动元素会被录制进去
 
-## 网页录制功能增强版
+## ⚠ 网页录制功能增强版
 该模式需要`chrome://flags/#element-capture`开启，与[网页录制功能](#网页录制功能)差不多，但[`cropTarget`](https://developer.chrome.com/docs/web-platform/region-capture#deriving_a_croptarget)替换成[`restrictionTarget`](https://screen-share.github.io/element-capture/)
 
 > [!NOTE]
@@ -69,7 +69,7 @@
    1. 测试下来网页会非常卡，性能很差
    2. 无法录制非同源iframe的视频，而cropTarget却可以
 
-## 插件录制功能
+## ⚠ 插件录制功能
 使用插件的[`tabCapture`](https://developer.chrome.com/docs/extensions/reference/api/tabCapture)录制，然后网页获取到`mediaStream`放到`canvas`上进行裁剪，与[网页录制功能](#网页录制功能)相似
 
 > [!NOTE]
